@@ -26,7 +26,7 @@ I believe software engineering is at a turning point as AI agents become partici
 - **AI Governance in Software Engineering.** Understanding how software projects [respond to AI-generated contributions](https://doi.org/10.1145/3832783.3837448) and whether agents [comply with the rules that govern their participation](https://arxiv.org/abs/2607.26819).
 - **Open-Source Software Ecosystems.** Understanding how open-source communities [organize collaboration](https://arxiv.org/abs/2607.19022) and manage software [reuse](https://arxiv.org/abs/2607.02059), [provenance](https://doi.org/10.1145/3660822), and [risk](https://arxiv.org/abs/2510.25882).
 
-I'm always open to conversations and believe there is real value in exchanging ideas, experiences, and perspectives. If you have thoughts on my work, a question, a different perspective, or an idea for research or collaboration, I'd be glad to hear from you. I'm also happy to share what I know or help when I can. You can reach me at [<span class="link-lead"><i class="fas fa-envelope link-logo" aria-hidden="true"></i>yangwh@stu.pku.edu.cn</span>](mailto:yangwh@stu.pku.edu.cn).
+I'm always open to conversations and believe there is real value in exchanging ideas, experiences, and perspectives. If you have thoughts on my work, a question, a different perspective, or an idea for research or collaboration, I'd be glad to hear from you. I'm also happy to share what I know or help when I can. You can reach me at [<span class="link-lead"><i class="fas fa-envelope link-logo" aria-hidden="true"></i>yangwh@stu.pku.edu.cn</span>](mailto:yangwh@stu.pku.edu.cn) or on <span class="link-lead"><i class="fab fa-weixin link-logo" aria-hidden="true"></i>WeChat ({{ site.author.wechat | escape }})</span>.
 
 ## 🔥 News
 
