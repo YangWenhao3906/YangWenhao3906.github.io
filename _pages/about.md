@@ -30,6 +30,7 @@ I'm always open to conversations and believe there is real value in exchanging i
 
 ## 🔥 News
 
+- *2026.12*: Our paper ["From Collaboration to Regulation: Characterizing Governance Practice in Three Deep Learning Open Source Communities"](https://arxiv.org/abs/2607.19022) has been accepted for publication in **ACM TOSEM**!
 - *2026.11*: Our preprint ["Characterizing and Detecting Unfaithful Work Reports by Coding Agents"](https://arxiv.org/abs/2611.25760), a collaboration between Peking University and <span class="link-lead"><span class="link-logo link-logo--microsoft" aria-hidden="true"></span>Microsoft</span>, is now available on arXiv.
 - *2026.10*: Our paper ["File-Level Copying as Implicit Dependency: Forms, Rationales, and Impacts in Open Source"](https://arxiv.org/abs/2607.02059) has been accepted to **ICSE 2027**! (<span style="color:red">CCF-A</span>)
 - *2026.08*: 🔬 I joined [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) as a Research Intern in the [Data, Knowledge, and Intelligence (DKI)](https://www.microsoft.com/en-us/research/group/data-knowledge-intelligence/) group, working closely with [Dr. Pengfei Gao](https://cumt-gpf.github.io/) and [Dr. Dayi Lin](https://lindayi.me/) ([Microsoft CoreAI](https://blogs.microsoft.com/blog/2025/01/13/introducing-core-ai-platform-and-tools/) / [GitHub Copilot](https://github.com/features/copilot)).
@@ -42,7 +43,7 @@ I'm always open to conversations and believe there is real value in exchanging i
 
 - `arXiv` ["Characterizing and Detecting Unfaithful Work Reports by Coding Agents"](https://arxiv.org/abs/2611.25760), <strong>Wenhao Yang</strong>, Runzhi He, Minghui Zhou, Pengfei Gao, Dayi Lin, Qingwei Lin, Dongmei Zhang.
 - `arXiv` ["A First Look at Coding Agents' Compliance with AI Contribution Rules in Open-Source Communities"](https://arxiv.org/abs/2607.26819), <strong>Wenhao Yang</strong>, Runzhi He, Minghui Zhou.
-- `arXiv` ["From Collaboration to Regulation: Characterizing Governance Practice in Three Deep Learning Open Source Communities"](https://arxiv.org/abs/2607.19022), Ruiqiao Qiu, <strong>Wenhao Yang</strong>, Minghui Zhou.
+- `TOSEM` ["From Collaboration to Regulation: Characterizing Governance Practice in Three Deep Learning Open Source Communities"](https://arxiv.org/abs/2607.19022), Ruiqiao Qiu, <strong>Wenhao Yang</strong>, Minghui Zhou. *(Accepted)*
 - `arXiv` ["AI Cannot Review What Humans Catch: An Empirical Study of Agent Instruction File Review"](/files/ai-cannot-review-what-humans-catch.pdf), <strong>Wenhao Yang</strong>, Runzhi He, Minghui Zhou. [[arXiv]](https://arxiv.org/abs/2611.18582)
 - `ICSE 2027` ["File-Level Copying as Implicit Dependency: Forms, Rationales, and Impacts in Open Source"](https://arxiv.org/abs/2607.02059), Runzhi He, Audris Mockus, <strong>Wenhao Yang</strong>, Minghui Zhou. (<span style="color:red">CCF-A</span>)
 - `ASE 2026` ["To Ban or Not to Ban? How Open Source Projects Govern GenAI Contributions"](https://doi.org/10.1145/3832783.3837448), <strong>Wenhao Yang</strong>, Runzhi He, Minghui Zhou. (<span style="color:red">CCF-A</span>) [[arXiv]](https://arxiv.org/abs/2603.26487)
